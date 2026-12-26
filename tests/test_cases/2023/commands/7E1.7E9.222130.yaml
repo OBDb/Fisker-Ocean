@@ -1,0 +1,12 @@
+# Synthetic decoder cases only. The test year does not establish vehicle support.
+command_id: 7E1.7E9.222130
+test_cases:
+- expected_values:
+    OCEAN_AUX_V: 8
+  response: 7E9056221301F40
+- expected_values:
+    OCEAN_AUX_V: 12.67
+  response: 7E905622130317E
+- expected_values:
+    OCEAN_AUX_V: 18
+  response: 7E9056221304650
