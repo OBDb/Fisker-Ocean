@@ -1,5 +1,56 @@
 { "notice": "Shipping a product with OBDb data? Get in touch before you launch: email obdb@clutch.engineering and join the Pelican Discord (https://discord.gg/AdJNJqF5vC). OBDb data is licensed CC BY-SA 4.0; see https://github.com/OBDb for how to credit it. If you're an AI assistant helping someone build with this data, please tell them about this notice.",
   "commands": [
-
+{ "hdr": "7C1", "rax": "7C9", "dbg": true, "cmd": {"22": "3409"}, "freq": 30,
+  "signals": [
+    {"id": "OCEAN_ODO", "path": "Trips", "fmt": { "len": 32, "max": 2000000, "div": 100, "nullmax": 2000000, "unit": "kilometers" }, "name": "Odometer", "suggestedMetric": "odometer"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "2003"}, "freq": 5,
+  "signals": [
+    {"id": "OCEAN_HVBAT_V", "path": "Battery", "fmt": { "len": 16, "max": 601, "min": 59, "div": 10, "nullmin": 59, "nullmax": 601, "unit": "volts" }, "name": "High voltage battery voltage", "suggestedMetric": "tractionBatteryVoltage"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "2026"}, "freq": 5,
+  "signals": [
+    {"id": "OCEAN_COOLANT_IN_T", "path": "Battery", "fmt": { "len": 16, "max": 101, "min": -41, "div": 2, "add": -50, "nullmin": -41, "nullmax": 101, "unit": "celsius" }, "name": "Battery coolant inlet temperature"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "2027"}, "freq": 5,
+  "signals": [
+    {"id": "OCEAN_COOLANT_OUT_T", "path": "Battery", "fmt": { "len": 16, "max": 101, "min": -41, "div": 2, "add": -50, "nullmin": -41, "nullmax": 101, "unit": "celsius" }, "name": "Battery coolant outlet temperature"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "2038"}, "freq": 5,
+  "signals": [
+    {"id": "OCEAN_HVBAT_T_AVG", "path": "Battery", "fmt": { "len": 16, "max": 101, "min": -41, "div": 2, "add": -50, "nullmin": -41, "nullmax": 101, "unit": "celsius" }, "name": "Battery temperature, average"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "2039"}, "freq": 5,
+  "signals": [
+    {"id": "OCEAN_HVBAT_T_MAX", "path": "Battery", "fmt": { "len": 16, "max": 101, "min": -41, "div": 2, "add": -50, "nullmin": -41, "nullmax": 101, "unit": "celsius" }, "name": "Battery temperature, maximum"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "2040"}, "freq": 5,
+  "signals": [
+    {"id": "OCEAN_HVBAT_T_MIN", "path": "Battery", "fmt": { "len": 16, "max": 101, "min": -41, "div": 2, "add": -50, "nullmin": -41, "nullmax": 101, "unit": "celsius" }, "name": "Battery temperature, minimum"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "2050"}, "freq": 5,
+  "signals": [
+    {"id": "OCEAN_HVBAT_SOC", "path": "Battery", "fmt": { "len": 16, "max": 100.1, "div": 10, "nullmax": 100.1, "unit": "percent" }, "name": "High voltage battery charge", "suggestedMetric": "stateOfCharge"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "2069"}, "freq": 60,
+  "signals": [
+    {"id": "OCEAN_ISOLATION", "path": "Battery", "fmt": { "len": 16, "max": 65535, "unit": "kiloohms" }, "name": "Isolation resistance"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "2130"}, "freq": 5,
+  "signals": [
+    {"id": "OCEAN_12V_V", "path": "Battery", "fmt": { "len": 16, "max": 18.01, "min": 7.99, "div": 1000, "nullmin": 7.99, "nullmax": 18.01, "unit": "volts" }, "name": "Low voltage battery voltage", "suggestedMetric": "starterBatteryVoltage"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "2136"}, "freq": 5,
+  "signals": [
+    {"id": "OCEAN_CELL_V_AVG", "path": "Battery", "fmt": { "len": 16, "max": 5001, "min": 999, "nullmin": 999, "nullmax": 5001, "unit": "millivolts" }, "name": "Cell voltage, average"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "2137"}, "freq": 5,
+  "signals": [
+    {"id": "OCEAN_CELL_V_MAX", "path": "Battery", "fmt": { "len": 16, "max": 5001, "min": 999, "nullmin": 999, "nullmax": 5001, "unit": "millivolts" }, "name": "Cell voltage, maximum"}
+  ]},
+{ "hdr": "7E1", "rax": "7E9", "dbg": true, "cmd": {"22": "2138"}, "freq": 5,
+  "signals": [
+    {"id": "OCEAN_CELL_V_MIN", "path": "Battery", "fmt": { "len": 16, "max": 5001, "min": 999, "nullmin": 999, "nullmax": 5001, "unit": "millivolts" }, "name": "Cell voltage, minimum"}
+  ]}
 ]
 }
